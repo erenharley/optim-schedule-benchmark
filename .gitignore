@@ -224,6 +224,5 @@ __marimo__/
 
 .venv/
 data/
-checkpoints/
-results/
+outputs/
 *.pt
